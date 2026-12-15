@@ -1,0 +1,11 @@
+{
+    "form": "chibi",
+    "scale": 1.0,
+    "sound_enabled": true,
+    "always_on_top": true,
+    "click_through": false,
+    "show_diya": true,
+    "show_laddu": true,
+    "pos_x": 889,
+    "pos_y": 401
+}
